@@ -80,3 +80,6 @@ Le projet est versionné avec Git. Convention de branches :
 
 Le suivi est assuré via GitHub Issues et un tableau GitHub Projects
 (colonnes : À faire / En cours / En test / Terminé).
+
+## Workflow de branches
+Ce projet suit une convention main / develop / feature / fix.
