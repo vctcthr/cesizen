@@ -83,3 +83,5 @@ Le suivi est assuré via GitHub Issues et un tableau GitHub Projects
 
 ## Workflow de branches
 Ce projet suit une convention main / develop / feature / fix.
+
+Cette branche illustre la convention fix/xxx pour les corrections d'anomalies.
